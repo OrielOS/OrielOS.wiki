@@ -1,6 +1,7 @@
 ### Documentation
 
 - [Home](Home)
+- [Using Start](Using-Start)
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine)
 - [Updates and going back](Updates-and-going-back)
 - [Installing apps](Installing-apps)
