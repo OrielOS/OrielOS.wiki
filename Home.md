@@ -10,12 +10,13 @@ Contains:
 - [Installing apps](Installing-apps): the Store, Flathub, and how Firefox arrives on first boot.
 - [Keyboard shortcuts](Keyboard-shortcuts): the Windows shortcuts for Start, Files, Run, Process Manager, Screenshot and more.
 - [Secure Boot and your drivers](Secure-Boot-and-your-drivers): the one-time blue screen that lets the NVIDIA driver and other drivers load, and the firmware update warning.
+- [Games and controllers](Games-and-controllers): what OrielOS sets up for games, pairing Xbox and PlayStation controllers, and apps for gaming mice and lighting.
 - [Games with anti-cheat](Games-with-anticheat): why OrielOS always starts in the mode that games with anti-cheat need, and why there's Sleep but no Hibernate.
 
 Will contain:
 
 - Guides for installing.
-- Guides for gaming and for running Windows programs.
+- Guides for running Windows programs and for each game's settings.
 
 Need help? Ask in the [Q&A](https://github.com/ncjsvr/OrielOS/discussions/categories/q-a) category of GitHub Discussions, or chat on [the official OrielOS Discord server](https://discord.gg/RnpZYaKbHA).
 
