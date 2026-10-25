@@ -1,1 +1,19 @@
-Welcome to the OrielOS wiki!
+User documentation for OrielOS.
+
+These pages are also published as the repository's [wiki](https://github.com/ncjsvr/OrielOS/wiki), which is generated from this folder.
+
+Contains:
+
+- [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine): build OrielOS, make a virtual machine disk and start it in QEMU or VMware Workstation.
+- [Updates and going back](Updates-and-going-back): how OrielOS prepares an update for the next restart, and how to go back to the previous version.
+- [Installing apps](Installing-apps): the Store, Flathub, and how Firefox arrives on first boot.
+- [Keyboard shortcuts](Keyboard-shortcuts): the Windows shortcuts for Start, Files, Run, Process Manager, Screenshot and more.
+- [Secure Boot and your drivers](Secure-Boot-and-your-drivers): the one-time blue screen that lets the NVIDIA driver and other drivers load, and the firmware update warning.
+- [Games with anti-cheat](Games-with-anticheat): why OrielOS always starts in the mode that games with anti-cheat need, and why there's Sleep but no Hibernate.
+
+Will contain:
+
+- Guides for installing.
+- Guides for gaming and for running Windows programs.
+
+Licence: CC BY-SA 4.0 (see `LICENSE` in this folder), not the GPL.
