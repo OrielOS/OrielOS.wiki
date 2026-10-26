@@ -4,6 +4,7 @@
 - [Settings](Settings)
 - [Using Start](Using-Start)
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine)
+- [Known limitations](Known-limitations)
 - [Updates and going back](Updates-and-going-back)
 - [Installing apps](Installing-apps)
 - [Keyboard shortcuts](Keyboard-shortcuts)

@@ -7,6 +7,7 @@ Contains:
 - [Settings](Settings): the categories, finding a setting, and applying changes.
 - [Using Start](Using-Start): searching, pinning apps, All apps, recommendations, and the account and power buttons.
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine): build OrielOS, make a virtual machine disk and start it in QEMU or VMware Workstation.
+- [Known limitations](Known-limitations): what OrielOS can't do yet, and what it won't do by design.
 - [Updates and going back](Updates-and-going-back): how OrielOS prepares an update for the next restart, and how to go back to the previous version.
 - [Installing apps](Installing-apps): the Store, Flathub, and how Firefox arrives on first boot.
 - [Keyboard shortcuts](Keyboard-shortcuts): the Windows shortcuts for Start, Files, Run, Process Manager, Screenshot and more.
