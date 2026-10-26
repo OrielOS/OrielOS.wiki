@@ -4,6 +4,7 @@ These pages are also published as the repository's [wiki](https://github.com/ncj
 
 Contains:
 
+- [Settings](Settings): the categories, finding a setting, and applying changes.
 - [Using Start](Using-Start): searching, pinning apps, All apps, recommendations, and the account and power buttons.
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine): build OrielOS, make a virtual machine disk and start it in QEMU or VMware Workstation.
 - [Updates and going back](Updates-and-going-back): how OrielOS prepares an update for the next restart, and how to go back to the previous version.
