@@ -14,4 +14,5 @@
 - [Secure Boot and your drivers](Secure-Boot-and-your-drivers)
 - [Games and controllers](Games-and-controllers)
 - [Games with anti-cheat](Games-with-anticheat)
+- [Windows programs](Windows-programs)
 - [Getting help](Getting-help)
