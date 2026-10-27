@@ -6,6 +6,7 @@ Contains:
 
 - [Install OrielOS](Install-OrielOS): download the installer, make a USB stick, make room next to Windows, install and start OrielOS for the first time.
 - [Status](Status): what works today, what doesn't work yet, and what's planned.
+- [The desktop](The-desktop): the taskbar, the system tray, snapping windows, Files, taking a screenshot, Process Manager, and light and dark.
 - [Settings](Settings): the categories, finding a setting, and applying changes.
 - [Using Start](Using-Start): searching, pinning apps, All apps, recommendations, and the account and power buttons.
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine): build OrielOS, make a virtual machine disk and start it in QEMU or VMware Workstation.
@@ -16,6 +17,8 @@ Contains:
 - [Secure Boot and your drivers](Secure-Boot-and-your-drivers): the one-time blue screen that lets the NVIDIA driver and other drivers load, and the firmware update warning.
 - [Games and controllers](Games-and-controllers): what OrielOS sets up for games, pairing Xbox and PlayStation controllers, and apps for gaming mice and lighting.
 - [Games with anti-cheat](Games-with-anticheat): why OrielOS always starts in the mode that games with anti-cheat need, and why there's Sleep but no Hibernate.
+- [Getting help](Getting-help): where to look things up, where to ask, and how to report a problem.
+- `images/`: the screenshots in these guides, taken from OrielOS.
 
 Will contain:
 

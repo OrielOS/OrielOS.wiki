@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Install OrielOS](Install-OrielOS)
 - [Status](Status)
+- [The desktop](The-desktop)
 - [Settings](Settings)
 - [Using Start](Using-Start)
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine)
@@ -13,3 +14,4 @@
 - [Secure Boot and your drivers](Secure-Boot-and-your-drivers)
 - [Games and controllers](Games-and-controllers)
 - [Games with anti-cheat](Games-with-anticheat)
+- [Getting help](Getting-help)
