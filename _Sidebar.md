@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Install OrielOS](Install-OrielOS)
+- [Status](Status)
 - [Settings](Settings)
 - [Using Start](Using-Start)
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine)
