@@ -4,8 +4,7 @@ OrielOS is in early development. This page lists what it can't do yet, and what 
 
 - **It has been tested on few real PCs so far.** OrielOS runs on an MSI laptop with an RTX 4050 (installed next to Windows 11, and on its own), and in virtual machines. Laptops aren't officially supported yet: OrielOS is built for desktop PCs.
 - **The installer needs an internet connection.** It downloads OrielOS while it installs, over Wi-Fi or a cable: see [Install OrielOS](Install-OrielOS).
-- **The installer doesn't shrink Windows for you.** Make room for OrielOS in Windows' Disk Management first, as [Install OrielOS](Install-OrielOS) shows. It also doesn't warn about BitLocker yet, so save your recovery key before you start.
-- **The installer calls itself "OrielOS 44"**, after the Fedora release it's built from, not OrielOS's own version number.
+- **The installer doesn't shrink Windows for you.** Make room for OrielOS in Windows' Disk Management first, as [Install OrielOS](Install-OrielOS) shows.
 - **A virtual machine isn't a gaming PC.** In a virtual machine the desktop uses basic graphics, so it can feel slower and games don't run as they would on your PC (see [Graphics in a virtual machine](Try-OrielOS-in-a-virtual-machine#graphics-in-a-virtual-machine)).
 
 ## Games
