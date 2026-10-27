@@ -1,6 +1,7 @@
 ### Documentation
 
 - [Home](Home)
+- [Install OrielOS](Install-OrielOS)
 - [Settings](Settings)
 - [Using Start](Using-Start)
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine)
