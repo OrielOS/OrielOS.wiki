@@ -1,6 +1,6 @@
 The OrielOS desktop works the way you expect if you're coming from Windows: a taskbar along the bottom, Start in the middle of it, and the system tray and clock on the right.
 
-![The OrielOS desktop: the Daybreak wallpaper, with the taskbar along the bottom holding Start, Files, Firefox and the Store in the middle, and the system tray and clock on the right](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/desktop.webp)
+![The OrielOS desktop: the Daybreak wallpaper, with the taskbar along the bottom holding Start, Files, Firefox and the Store in the middle, and the system tray and clock on the right](https://github.com/OrielOS/OrielOS/raw/main/docs/images/desktop.webp)
 
 ## The taskbar
 
@@ -26,7 +26,7 @@ Notifications appear above the system tray and stay in its notification list unt
 - **Snap a window** to one side with Windows + Left or Right arrow, or drag it to the edge of the screen.
 - **Snap layouts:** press Windows + Z to choose a half, a third or a quarter of the screen for the window you're using.
 
-  ![Snap layouts open over Files, showing layouts of halves, thirds and quarters to choose from](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/snap-layouts.webp)
+  ![Snap layouts open over Files, showing layouts of halves, thirds and quarters to choose from](https://github.com/OrielOS/OrielOS/raw/main/docs/images/snap-layouts.webp)
 
 - **See every window** with Windows + Tab, and switch between them with Alt + Tab.
 
@@ -42,7 +42,7 @@ Notifications appear above the system tray and stay in its notification list unt
 - **Windows + PrtSc:** saves the whole screen to **Pictures > Screenshots**.
 - **Alt + PrtSc:** captures the window you're using.
 
-![Screenshot ready to capture, with the screen dimmed and the hint "Click and drag to make a selection"](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/screenshot.webp)
+![Screenshot ready to capture, with the screen dimmed and the hint "Click and drag to make a selection"](https://github.com/OrielOS/OrielOS/raw/main/docs/images/screenshot.webp)
 
 Screenshot is also in Start, under that name.
 
@@ -50,13 +50,13 @@ Screenshot is also in Start, under that name.
 
 When an app stops responding, press Ctrl + Shift + Esc to open **Process Manager**. It shows what's running and how much of the processor, memory, disk and network each app uses. Select the app and choose **End process** to close it.
 
-![Process Manager, with graphs of processor, memory, disk and network use above a list of running applications](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/process-manager.webp)
+![Process Manager, with graphs of processor, memory, disk and network use above a list of running applications](https://github.com/OrielOS/OrielOS/raw/main/docs/images/process-manager.webp)
 
 ## Light and dark
 
 OrielOS has a light and a dark look. Switch between them in **Settings > Personalisation > Themes**, and choose the colour of highlights in **Accent colour** on the same page's list. Each look has its own wallpaper: Daybreak for light and Nightfall for dark.
 
-![The desktop in dark mode, with Start open over the Nightfall wallpaper](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/desktop-dark.webp)
+![The desktop in dark mode, with Start open over the Nightfall wallpaper](https://github.com/OrielOS/OrielOS/raw/main/docs/images/desktop-dark.webp)
 
 ## Locking and signing out
 

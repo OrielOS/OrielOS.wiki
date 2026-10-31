@@ -8,7 +8,7 @@ If there is no connection on the first start, OrielOS tries again every five min
 
 ## Installing an app
 
-![The Store's home page, with categories on the left and popular apps such as Spotify and VLC](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/store.webp)
+![The Store's home page, with categories on the left and popular apps such as Spotify and VLC](https://github.com/OrielOS/OrielOS/raw/main/docs/images/store.webp)
 
 1. Open the Store from Start.
 2. Search for the app, or browse the categories.

@@ -20,13 +20,13 @@ During the next restart, before OrielOS starts, a blue screen appears with the t
 1. Press any key.
 2. Choose **Enroll MOK** and press Enter. (Use the arrow keys to move between choices.)
 
-   ![The blue Perform MOK management screen, with Continue boot, Enroll MOK, Enroll key from disk and Enroll hash from disk](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/secure-boot-enrol-menu.webp)
+   ![The blue Perform MOK management screen, with Continue boot, Enroll MOK, Enroll key from disk and Enroll hash from disk](https://github.com/OrielOS/OrielOS/raw/main/docs/images/secure-boot-enrol-menu.webp)
 
 3. Choose **Continue** and press Enter.
 4. Choose **Yes** and press Enter.
 5. Type the password `orielos` and press Enter. Nothing appears on screen as you type.
 
-   ![The blue Enroll the key(s)? screen, asking for a password](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/secure-boot-password.webp)
+   ![The blue Enroll the key(s)? screen, asking for a password](https://github.com/OrielOS/OrielOS/raw/main/docs/images/secure-boot-password.webp)
 
 6. Choose **Reboot** and press Enter.
 

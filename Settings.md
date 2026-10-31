@@ -2,7 +2,7 @@ Settings is where you change how OrielOS works. Open it with Windows + I, or cho
 
 ## Finding a setting
 
-![Settings open on System, with the categories on the left and System's pages, such as Display, Sound and Power mode, on the right](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/settings.webp)
+![Settings open on System, with the categories on the left and System's pages, such as Display, Sound and Power mode, on the right](https://github.com/OrielOS/OrielOS/raw/main/docs/images/settings.webp)
 
 The categories on the left come in the order you know from Windows:
 

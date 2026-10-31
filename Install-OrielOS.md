@@ -18,7 +18,7 @@ This guide takes you from download to desktop: making the USB stick, making room
 
 ## 1. Download
 
-Download **OrielOS.iso** from the [latest release](https://github.com/ncjsvr/OrielOS/releases/latest), with **SHA256SUMS** next to it. To check the download, compare the ISO's SHA-256 with the line in SHA256SUMS (it's also shown on [orielos.org/download](https://orielos.org/download/)): in Windows PowerShell, `Get-FileHash OrielOS.iso`; on macOS, `shasum -a 256 OrielOS.iso`; on Linux, `sha256sum -c SHA256SUMS --ignore-missing`. If they don't match, download the ISO again.
+Download **OrielOS.iso** from the [latest release](https://github.com/OrielOS/OrielOS/releases/latest), with **SHA256SUMS** next to it. To check the download, compare the ISO's SHA-256 with the line in SHA256SUMS (it's also shown on [orielos.org/download](https://orielos.org/download/)): in Windows PowerShell, `Get-FileHash OrielOS.iso`; on macOS, `shasum -a 256 OrielOS.iso`; on Linux, `sha256sum -c SHA256SUMS --ignore-missing`. If they don't match, download the ISO again.
 
 ## 2. Make the USB stick
 
@@ -37,7 +37,7 @@ Choose **Install OrielOS** in the menu that appears. The menu and the installer 
 1. Choose your **language** and select **Continue**.
 2. On the summary screen:
 
-   ![The installer's summary screen, with Keyboard, Language Support, Time & Date, Installation Destination and Network & Host Name](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/installer-summary.webp)
+   ![The installer's summary screen, with Keyboard, Language Support, Time & Date, Installation Destination and Network & Host Name](https://github.com/OrielOS/OrielOS/raw/main/docs/images/installer-summary.webp)
 
    - **Network & Host Name**: connect to Wi-Fi if you're not on a cable.
    - **Keyboard** and **Time & Date**: open each, check it, and select **Done**.
@@ -45,10 +45,10 @@ Choose **Install OrielOS** in the menu that appears. The menu and the installer 
      - **Next to Windows**: keep **Automatic** and leave "Free up space" unticked; the installer uses only the unallocated space you made. It may warn that the EFI system partition is under 500 MiB: that's Windows' boot partition, which OrielOS shares, and the warning is harmless. If Windows' drive is encrypted with BitLocker, it also warns that Windows may ask for the recovery key: have the key ready, as above.
      - **On the whole drive**: tick "Free up space by removing or shrinking existing partitions", select **Done**, then **Delete all** and **Reclaim space**. Everything on that drive is erased.
 
-   ![Installation Destination, with the drive to install on selected and Automatic chosen under Storage Configuration](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/installer-destination.webp)
+   ![Installation Destination, with the drive to install on selected and Automatic chosen under Storage Configuration](https://github.com/OrielOS/OrielOS/raw/main/docs/images/installer-destination.webp)
 3. Select **Begin Installation**. The installer downloads OrielOS and shows how much is left and roughly how long it will take, then installs it.
 
-   ![Installation Progress, with a bar showing how much of OrielOS has been downloaded and about how many minutes are left](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/installer-progress.webp)
+   ![Installation Progress, with a bar showing how much of OrielOS has been downloaded and about how many minutes are left](https://github.com/OrielOS/OrielOS/raw/main/docs/images/installer-progress.webp)
 
 4. When it's done, select **Reboot System** and remove the USB stick.
 
@@ -60,7 +60,7 @@ The installer doesn't ask for an account: OrielOS asks for it when it first star
 - During the very first start, a red line about **"Load Kernel Modules"** may flash past. It's expected: your PC doesn't trust OrielOS's extra drivers yet (the next step fixes that).
 - **The first-run setup** asks for your language, keyboard layout, network, time zone and power settings, then creates your account.
 
-  ![The first-run setup's Language page over the desktop wallpaper, with a list of languages to choose from](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/first-start-language.webp)
+  ![The first-run setup's Language page over the desktop wallpaper, with a list of languages to choose from](https://github.com/OrielOS/OrielOS/raw/main/docs/images/first-start-language.webp)
 
 - A notification, **Finish setting up your graphics driver**, asks you to restart once and confirm a key on a blue screen, with the password `orielos`. This lets the NVIDIA driver and other drivers load. [Secure Boot and your drivers](Secure-Boot-and-your-drivers) shows each step. If you see no blue screen, your PC already trusts the key (for example after installing OrielOS before).
 
@@ -75,4 +75,4 @@ The installer doesn't ask for an account: OrielOS asks for it when it first star
 - **The PC starts Windows, not the stick**: open the boot menu again, or put USB first in the firmware's boot order.
 - **The installer's screen freezes before it starts**: restart and start from the stick again.
 - **Reinstalling next to Windows**: in Installation Destination, tick "Free up space", select **Done**, and delete only the earlier OrielOS's two partitions (an ext4 one of about 2 GiB and a btrfs one named `orielos`), never the EFI System Partition or Windows' ntfs partitions. Then select **Reclaim space**.
-- **Ask for help** in the [Q&A](https://github.com/ncjsvr/OrielOS/discussions/categories/q-a) category of GitHub Discussions, or on [the official OrielOS Discord server](https://discord.gg/RnpZYaKbHA), with a photo of the screen.
+- **Ask for help** in the [Q&A](https://github.com/OrielOS/OrielOS/discussions/categories/q-a) category of GitHub Discussions, or on [the official OrielOS Discord server](https://discord.gg/RnpZYaKbHA), with a photo of the screen.

@@ -1,6 +1,6 @@
 Press the Windows key (Win), or click the Start button in the middle of the taskbar, to open Start. Press it again, or Escape, to close it.
 
-![Start, with the search box at the top, pinned apps such as Files, Firefox, the Store and Settings, recommended apps below, and the account and power buttons at the bottom](https://github.com/ncjsvr/OrielOS/raw/main/docs/images/start.webp)
+![Start, with the search box at the top, pinned apps such as Files, Firefox, the Store and Settings, recommended apps below, and the account and power buttons at the bottom](https://github.com/OrielOS/OrielOS/raw/main/docs/images/start.webp)
 
 ## Search
 
