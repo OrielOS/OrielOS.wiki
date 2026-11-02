@@ -15,4 +15,7 @@
 - [Games and controllers](Games-and-controllers)
 - [Games with anti-cheat](Games-with-anticheat)
 - [Windows programs](Windows-programs)
+- [Writing code on OrielOS](Writing-code-on-OrielOS)
+- [Privacy](Privacy)
+- [Switching back to stock Fedora](Switching-back-to-stock-Fedora)
 - [Getting help](Getting-help)
