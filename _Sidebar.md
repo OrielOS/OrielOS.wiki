@@ -9,6 +9,7 @@
 - [Try OrielOS in a virtual machine](Try-OrielOS-in-a-virtual-machine)
 - [Known limitations](Known-limitations)
 - [Updates and going back](Updates-and-going-back)
+- [Resetting this PC](Resetting-this-PC)
 - [Installing apps](Installing-apps)
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Secure Boot and your drivers](Secure-Boot-and-your-drivers)
